@@ -40,6 +40,8 @@ Rules for anyone (Claude, ChatGPT/Codex, the Monday task) working on this repo:
 - 2026-11-28 — Avon Thanksgiving Tournament, from the tournament GameSheet and Fred: **Fri 11/27 L 0-2 vs Avon Panthers; Fri 11/27 L 0-10 @ Salisbury; Sat 11/28 L 0-9 @ West Hartford.** Ana Straker in goal all three games. Absent: Adde Zuck and Olivia Schortman (all three), Hailey Reilly (both Friday games), Bailey Pelletier ("BP", first game only), plus Vivianne Currence (standing rule).
 - 2026-11-28 — Team went 0-3, so no Sun 11/29 final. Removed the TBD final row from the schedule.
 
+- 2026-11-28 — No Game MVPs confirmed for the Avon Thanksgiving Tournament (Fred not sure there were any). Cleared last week's MVPs per the current-week rule. Add any if Fred names them.
+
 ## Pack Business (newsletter + site)
 - 2026-11-15 — Holiday Drive: Team News card on the Home tab until Sun 11/29 (data/announcements.js). Include it in Pack Business in the Nov 16 newsletter. The wish-list link lives in Claude's private newsletter notes. It goes in the email only, never on the public site or in this repo.
 
