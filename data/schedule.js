@@ -31,7 +31,6 @@ const GAMES = [
     {m:"November 2026", day:"Fri", date:"Nov 27", time:"10:20 AM", side:"home", opp:"Avon Panthers", loc:"Simsbury Farms", type:"Tournament", result:null},
     {m:"November 2026", day:"Fri", date:"Nov 27", time:"6:40 PM", side:"away", opp:"Salisbury", loc:"Avon Old Farms School", type:"Tournament", result:null},
     {m:"November 2026", day:"Sat", date:"Nov 28", time:"3:10 PM", side:"away", opp:"West Hartford", loc:"Simsbury Farms", type:"Tournament", result:null},
-    {m:"November 2026", day:"Sun", date:"Nov 29", time:"TBD", side:"away", opp:"Avon Thanksgiving Tournament", loc:"Avon Old Farms School", type:"Tournament", result:null},
 
     {m:"December 2026", day:"Sat", date:"Dec 5", time:"9:50 AM", side:"home", opp:"Darien Ice Cats G12U - Tier 2", loc:"Champions Lower Rink", type:"League", result:null},
     {m:"December 2026", day:"Sat", date:"Dec 5", time:"5:25 PM", side:"away", opp:"Darien Ice Cats G12U - Tier 2", loc:"Stamford Twin W", type:"League", result:null},

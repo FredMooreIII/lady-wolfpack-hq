@@ -1700,6 +1700,107 @@
       if(active)game=blankGame();
     }
 
+    // November 27 (Avon Thanksgiving Tournament): Wolfpack 0, Avon Panthers 2 (home). From the tournament GameSheet.
+    {
+      const gameId='game-nov-27-avon-panthers';
+      const matches=h=>h && (h.gameId===gameId ||
+        (h.date==='Nov 27' && h.opponent==='Avon Panthers'));
+      const saved=history.find(matches);
+      const active=matches(game)?game:null;
+      const reportMarker='avp-nov27-goal-1-v1';
+      if(!saved || !(saved.events || []).some(e=>e.id===reportMarker)){
+        const corrected=normalizeHistoryEntry({
+          ...(saved || {}), id:saved?.id || 'h-nov27-avon-panthers', gameId,
+          opponent:'Avon Panthers', date:'Nov 27', home:0, away:2,
+          manual:false, shootoutWinner:'', goalieStart:'Ana Straker',
+          goalieChanges:[],
+          absentPlayers:['Adde Zuck','Bailey Pelletier','Hailey Reilly','Olivia Schortman','Vivianne Currence'],
+          events:[
+            {id:'avp-nov27-goal-1-v1',type:'goal',team:'opp',period:2,elapsedMs:35000,oppNum:'17',oppAssist1:'97'},
+            {id:'avp-nov27-penalty-1',type:'penalty',team:'us',period:2,elapsedMs:431000,player:'Khloe Starkey',infraction:'Tripping/Clipping/Leg Checking',minutes:1.5},
+            {id:'avp-nov27-penalty-2',type:'penalty',team:'opp',period:3,elapsedMs:374000,oppNum:'87',infraction:'Body Checking',minutes:1.5},
+            {id:'avp-nov27-goal-2',type:'goal',team:'opp',period:3,elapsedMs:625000,oppNum:'85'}
+          ]
+        });
+        history=[corrected,...history.filter(h=>!matches(h))];
+      }
+      const finalResult=history.find(matches);
+      scheduleResults[gameId]=[finalResult.home,finalResult.away];
+      if(active)game=blankGame();
+    }
+
+    // November 27 (Avon Thanksgiving Tournament): Wolfpack 0, Salisbury Redhawks 10 (away). From the tournament GameSheet.
+    {
+      const gameId='game-nov-27-salisbury';
+      const matches=h=>h && (h.gameId===gameId ||
+        (h.date==='Nov 27' && h.opponent==='Salisbury'));
+      const saved=history.find(matches);
+      const active=matches(game)?game:null;
+      const reportMarker='sal-nov27-goal-1-v1';
+      if(!saved || !(saved.events || []).some(e=>e.id===reportMarker)){
+        const corrected=normalizeHistoryEntry({
+          ...(saved || {}), id:saved?.id || 'h-nov27-salisbury', gameId,
+          opponent:'Salisbury', date:'Nov 27', home:0, away:10,
+          manual:false, shootoutWinner:'', goalieStart:'Ana Straker',
+          goalieChanges:[],
+          absentPlayers:['Adde Zuck','Hailey Reilly','Olivia Schortman','Vivianne Currence'],
+          events:[
+            {id:'sal-nov27-goal-1-v1',type:'goal',team:'opp',period:1,elapsedMs:576000,oppNum:'33',oppAssist1:'49'},
+            {id:'sal-nov27-goal-2',type:'goal',team:'opp',period:1,elapsedMs:425000,oppNum:'81'},
+            {id:'sal-nov27-goal-3',type:'goal',team:'opp',period:1,elapsedMs:376000,oppNum:'4',oppAssist1:'81'},
+            {id:'sal-nov27-goal-4',type:'goal',team:'opp',period:1,elapsedMs:241000,oppNum:'37',oppAssist1:'7',oppAssist2:'41'},
+            {id:'sal-nov27-goal-5',type:'goal',team:'opp',period:1,elapsedMs:202000,oppNum:'49',oppAssist1:'15'},
+            {id:'sal-nov27-goal-6',type:'goal',team:'opp',period:2,elapsedMs:644000,oppNum:'48'},
+            {id:'sal-nov27-penalty-1',type:'penalty',team:'us',period:2,elapsedMs:543000,player:'Khloe Starkey',infraction:'Slashing',minutes:1.5},
+            {id:'sal-nov27-goal-7',type:'goal',team:'opp',period:2,elapsedMs:233000,oppNum:'33'},
+            {id:'sal-nov27-penalty-2',type:'penalty',team:'opp',period:3,elapsedMs:301000,oppNum:'15',infraction:'Holding',minutes:1.5},
+            {id:'sal-nov27-goal-8',type:'goal',team:'opp',period:3,elapsedMs:227000,oppNum:'81',oppAssist1:'48',note:'Shorthanded'},
+            {id:'sal-nov27-penalty-3',type:'penalty',team:'opp',period:3,elapsedMs:202000,infraction:'Too Many Players on the Ice (bench minor)',minutes:1.5},
+            {id:'sal-nov27-goal-9',type:'goal',team:'opp',period:3,elapsedMs:187000,oppNum:'81',note:'Shorthanded'},
+            {id:'sal-nov27-goal-10',type:'goal',team:'opp',period:3,elapsedMs:45000,oppNum:'7',oppAssist1:'33'}
+          ]
+        });
+        history=[corrected,...history.filter(h=>!matches(h))];
+      }
+      const finalResult=history.find(matches);
+      scheduleResults[gameId]=[finalResult.home,finalResult.away];
+      if(active)game=blankGame();
+    }
+
+    // November 28 (Avon Thanksgiving Tournament): Wolfpack 0, West Hartford 9 (away). From the tournament GameSheet.
+    {
+      const gameId='game-nov-28-west-hartford';
+      const matches=h=>h && (h.gameId===gameId ||
+        (h.date==='Nov 28' && h.opponent==='West Hartford'));
+      const saved=history.find(matches);
+      const active=matches(game)?game:null;
+      const reportMarker='wh-nov28-goal-1-v1';
+      if(!saved || !(saved.events || []).some(e=>e.id===reportMarker)){
+        const corrected=normalizeHistoryEntry({
+          ...(saved || {}), id:saved?.id || 'h-nov28-west-hartford', gameId,
+          opponent:'West Hartford', date:'Nov 28', home:0, away:9,
+          manual:false, shootoutWinner:'', goalieStart:'Ana Straker',
+          goalieChanges:[],
+          absentPlayers:['Adde Zuck','Olivia Schortman','Vivianne Currence'],
+          events:[
+            {id:'wh-nov28-goal-1-v1',type:'goal',team:'opp',period:1,elapsedMs:456000,oppNum:'14',oppAssist1:'52'},
+            {id:'wh-nov28-goal-2',type:'goal',team:'opp',period:1,elapsedMs:193000,oppNum:'14',oppAssist1:'79'},
+            {id:'wh-nov28-goal-3',type:'goal',team:'opp',period:1,elapsedMs:170000,oppNum:'27',oppAssist1:'52'},
+            {id:'wh-nov28-goal-4',type:'goal',team:'opp',period:1,elapsedMs:78000,oppNum:'78',oppAssist1:'28'},
+            {id:'wh-nov28-goal-5',type:'goal',team:'opp',period:2,elapsedMs:660000,oppNum:'18'},
+            {id:'wh-nov28-goal-6',type:'goal',team:'opp',period:2,elapsedMs:275000,oppNum:'11',oppAssist1:'78'},
+            {id:'wh-nov28-goal-7',type:'goal',team:'opp',period:2,elapsedMs:67000,oppNum:'78',oppAssist1:'34'},
+            {id:'wh-nov28-goal-8',type:'goal',team:'opp',period:3,elapsedMs:652000,oppNum:'18'},
+            {id:'wh-nov28-goal-9',type:'goal',team:'opp',period:3,elapsedMs:97000,oppNum:'79',oppAssist1:'97'}
+          ]
+        });
+        history=[corrected,...history.filter(h=>!matches(h))];
+      }
+      const finalResult=history.find(matches);
+      scheduleResults[gameId]=[finalResult.home,finalResult.away];
+      if(active)game=blankGame();
+    }
+
     GAMES.forEach(g => {
       if (scheduleResults[g.id]) g.result = [Number(scheduleResults[g.id][0]) || 0, Number(scheduleResults[g.id][1]) || 0];
     });

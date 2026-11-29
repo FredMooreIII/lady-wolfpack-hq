@@ -9,8 +9,6 @@ Rules for anyone (Claude, ChatGPT/Codex, the Monday task) working on this repo:
 
 ## Schedule
 - 2026-11-04 — Sun 1/10/2027 @ Hamden U12 Girls (Louis Astorino Ice Arena): **8:00 AM** (Crossbar showed 9:10 AM).
-- 2026-11-05 — Sat 11/28/2026 @ West Hartford, Avon Thanksgiving Tournament (Simsbury Farms): **3:10 PM** (was 4:20 PM). Both Fri 11/27 games and the Sun 11/29 final (TBD) unchanged.
-- 2026-11-13 — Sun 11/29 Avon tournament final: Crossbar's 4:00 PM at Avon Old Farms is a **placeholder**. Keep it TBD until Fred confirms.
 - 2026-11-13 — There is **no Jan 30 game at Enfield**. MHR lists one; ignore it.
 
 ## Practices
@@ -38,6 +36,9 @@ Rules for anyone (Claude, ChatGPT/Codex, the Monday task) working on this repo:
 
 - 2026-11-23 — Sun 11/22 @ Central A1: scoresheet entered. Adde Zuck in goal the whole game; Ana Straker skated out. Absent: Olivia Schortman, Lizzie Melchiorre, Hailey Reilly. Central's 4th goal (4:03) read as the 2nd period.
 - 2026-11-23 — **Vivianne Currence stays on the roster but is marked absent for every game.** She hasn't played and won't be playing. Every new game must list her as absent (game report block or `KNOWN_ABSENCES` in data/config.js).
+
+- 2026-11-28 — Avon Thanksgiving Tournament, from the tournament GameSheet and Fred: **Fri 11/27 L 0-2 vs Avon Panthers; Fri 11/27 L 0-10 @ Salisbury; Sat 11/28 L 0-9 @ West Hartford.** Ana Straker in goal all three games. Absent: Adde Zuck and Olivia Schortman (all three), Hailey Reilly (both Friday games), Bailey Pelletier ("BP", first game only), plus Vivianne Currence (standing rule).
+- 2026-11-28 — Team went 0-3, so no Sun 11/29 final. Removed the TBD final row from the schedule.
 
 ## Pack Business (newsletter + site)
 - 2026-11-15 — Holiday Drive: Team News card on the Home tab until Sun 11/29 (data/announcements.js). Include it in Pack Business in the Nov 16 newsletter. The wish-list link lives in Claude's private newsletter notes. It goes in the email only, never on the public site or in this repo.
