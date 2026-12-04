@@ -40,7 +40,7 @@ const GAMES = [
     {m:"December 2026", day:"Sun", date:"Dec 27", time:"10:30 AM", side:"away", opp:"West Hartford Wolves B", loc:"Veterans Memorial Ice Rink", type:"League", result:null},
 
     {m:"January 2027", day:"Sat", date:"Jan 2", time:"9:45 AM", side:"away", opp:"Wallingford Hawks Blue", loc:"Choate Hockey Rink - Hemenway Rink", type:"League", result:null},
-    {m:"January 2027", day:"Sun", date:"Jan 3", time:"9:50 AM", side:"home", opp:"South Windsor A1", loc:"Champions Skating Center", type:"League", result:null},
+    {m:"January 2027", day:"Sun", date:"Jan 3", time:"9:50 AM", side:"home", opp:"Wonderland Wizards 12U B Blue", loc:"Champions Skating Center", type:"League", result:null},
     {m:"January 2027", day:"Sat", date:"Jan 9", time:"9:50 AM", side:"home", opp:"Hamden A1", loc:"Champions Skating Center", type:"League", result:null},
     {m:"January 2027", day:"Sun", date:"Jan 10", time:"8:00 AM", side:"away", opp:"Hamden U12 Girls", loc:"Louis Astorino Ice Arena", type:"League", result:null},
     {m:"January 2027", day:"Sun", date:"Jan 10", time:"1:30 PM", side:"home", opp:"Polar Bears G12U - Tier 2", loc:"Champions Lower Rink", type:"League", result:null},
