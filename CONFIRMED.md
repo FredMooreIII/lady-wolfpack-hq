@@ -8,7 +8,7 @@ Rules for anyone (Claude, ChatGPT/Codex, the Monday task) working on this repo:
 - Add a dated line every time Fred confirms a schedule, result or roster fact in chat.
 
 ## Schedule
-- 2026-12-04 — Sun 1/3/2027 home game at Champions, 9:50 AM: opponent is now **Wonderland Wizards 12U B Blue** (was South Windsor A1). Crossbar still shows South Windsor A1. Time and rink unchanged unless Fred says otherwise.
+- 2026-12-04 — Sun 1/3/2027 home game at Champions, 9:50 AM: opponent is now **Wonderland Wizards 12U B Blue** (was South Windsor A1). Crossbar now matches (9:50 AM, Champions Skating Center).
 - 2026-11-04 — Sun 1/10/2027 @ Hamden U12 Girls (Louis Astorino Ice Arena): **8:00 AM** (Crossbar showed 9:10 AM).
 - 2026-11-13 — There is **no Jan 30 game at Enfield**. MHR lists one; ignore it.
 
