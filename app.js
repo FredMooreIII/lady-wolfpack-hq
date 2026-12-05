@@ -1801,6 +1801,34 @@
       if(active)game=blankGame();
     }
 
+    // December 5 (9:50 AM): Wolfpack 0, Darien Ice Cats 3 (home). From the official GameSheet (G12U-017).
+    // Two Darien games on Dec 5: match by gameId only (the 5:25 PM game has its own id).
+    {
+      const gameId='game-dec-5-darien-ice-cats-g12u-tier-2';
+      const matches=h=>h && h.gameId===gameId;
+      const saved=history.find(matches);
+      const active=matches(game)?game:null;
+      const reportMarker='dar-dec5am-goal-1-v1';
+      if(!saved || !(saved.events || []).some(e=>e.id===reportMarker)){
+        const corrected=normalizeHistoryEntry({
+          ...(saved || {}), id:saved?.id || 'h-dec5am-darien', gameId,
+          opponent:'Darien Ice Cats G12U - Tier 2', date:'Dec 5', home:0, away:3,
+          manual:false, shootoutWinner:'', goalieStart:'Ana Straker',
+          goalieChanges:[{from:'Ana Straker',to:'Adde Zuck',period:2,elapsedMs:445000}],
+          absentPlayers:['Lizzie Melchiorre','Olivia Schortman','Vivianne Currence'],
+          events:[
+            {id:'dar-dec5am-goal-1-v1',type:'goal',team:'opp',period:1,elapsedMs:402000,oppNum:'13'},
+            {id:'dar-dec5am-goal-2',type:'goal',team:'opp',period:1,elapsedMs:114000,oppNum:'13'},
+            {id:'dar-dec5am-goal-3',type:'goal',team:'opp',period:3,elapsedMs:720000,oppNum:'89',oppAssist1:'17',oppAssist2:'8'}
+          ]
+        });
+        history=[corrected,...history.filter(h=>!matches(h))];
+      }
+      const finalResult=history.find(matches);
+      scheduleResults[gameId]=[finalResult.home,finalResult.away];
+      if(active)game=blankGame();
+    }
+
     GAMES.forEach(g => {
       if (scheduleResults[g.id]) g.result = [Number(scheduleResults[g.id][0]) || 0, Number(scheduleResults[g.id][1]) || 0];
     });

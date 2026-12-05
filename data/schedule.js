@@ -33,7 +33,7 @@ const GAMES = [
     {m:"November 2026", day:"Sat", date:"Nov 28", time:"3:10 PM", side:"away", opp:"West Hartford", loc:"Simsbury Farms", type:"Tournament", result:null},
 
     {m:"December 2026", day:"Sat", date:"Dec 5", time:"9:50 AM", side:"home", opp:"Darien Ice Cats G12U - Tier 2", loc:"Champions Lower Rink", type:"League", result:null},
-    {m:"December 2026", day:"Sat", date:"Dec 5", time:"5:25 PM", side:"away", opp:"Darien Ice Cats G12U - Tier 2", loc:"Stamford Twin W", type:"League", result:null},
+    {id:"game-dec-5-darien-ice-cats-g12u-tier-2-pm", m:"December 2026", day:"Sat", date:"Dec 5", time:"5:25 PM", side:"away", opp:"Darien Ice Cats G12U - Tier 2", loc:"Stamford Twin W", type:"League", result:null},
     {m:"December 2026", day:"Sun", date:"Dec 6", time:"12:40 PM", side:"away", opp:"CT Game Changers", loc:"Bolton Ice Palace", type:"League", result:null},
     {m:"December 2026", day:"Sat", date:"Dec 19", time:"12:15 PM", side:"away", opp:"Putnam Panthers A1", loc:"Tirrell Ice Rink", type:"League", result:null},
     {m:"December 2026", day:"Sun", date:"Dec 20", time:"9:50 AM", side:"home", opp:"Shoreline Sharks U12", loc:"Champions Skating Center", type:"League", result:null},

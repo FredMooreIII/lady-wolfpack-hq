@@ -8,6 +8,7 @@ Rules for anyone (Claude, ChatGPT/Codex, the Monday task) working on this repo:
 - Add a dated line every time Fred confirms a schedule, result or roster fact in chat.
 
 ## Schedule
+- 2026-12-05 — Sat 12/5 9:50 AM vs Darien Ice Cats (home): **L 0-3**, from the official GameSheet. 15-minute periods. No penalties, no MVP. Absent: Olivia Schortman, Lizzie Melchiorre, Vivianne Currence. Goalies split the game (GameSheet: Straker 22.58 min, Zuck 22.42 min); **assumed Ana started and Adde took over about 7:35 into the 2nd. Fred to confirm.** The 5:25 PM Darien game has its own id (game-dec-5-darien-ice-cats-g12u-tier-2-pm) so the two don't collide.
 - 2026-12-04 — Sun 1/3/2027 home game at Champions, 9:50 AM: opponent is now **Wonderland Wizards 12U B Blue** (was South Windsor A1). Crossbar now matches (9:50 AM, Champions Skating Center).
 - 2026-11-04 — Sun 1/10/2027 @ Hamden U12 Girls (Louis Astorino Ice Arena): **8:00 AM** (Crossbar showed 9:10 AM).
 - 2026-11-13 — There is **no Jan 30 game at Enfield**. MHR lists one; ignore it.
