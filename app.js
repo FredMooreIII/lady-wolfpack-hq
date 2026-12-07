@@ -1860,16 +1860,16 @@
       const matches=h=>h && h.gameId===gameId;
       const saved=history.find(matches);
       const active=matches(game)?game:null;
-      const reportMarker='gc-dec6-goal-1-v1';
+      const reportMarker='gc-dec6-goal-1-v2';
       if(!saved || !(saved.events || []).some(e=>e.id===reportMarker)){
         const corrected=normalizeHistoryEntry({
           ...(saved || {}), id:saved?.id || 'h-dec6-ct-game-changers', gameId,
           opponent:'CT Game Changers', date:'Dec 6', home:0, away:10,
           manual:false, shootoutWinner:'', goalieStart:'Adde Zuck',
-          goalieChanges:[],
+          goalieChanges:[{from:'Adde Zuck',to:'Ana Straker',period:2,elapsedMs:450000}],
           absentPlayers:['Olivia Schortman','Vivianne Currence'],
           events:[
-            {id:'gc-dec6-goal-1-v1',type:'goal',team:'opp',period:1,elapsedMs:633000,oppNum:'24',oppAssist1:'46'},
+            {id:'gc-dec6-goal-1-v2',type:'goal',team:'opp',period:1,elapsedMs:633000,oppNum:'24',oppAssist1:'46'},
             {id:'gc-dec6-penalty-1',type:'penalty',team:'opp',period:1,elapsedMs:639000,oppNum:'10',infraction:'Checking',minutes:1.5},
             {id:'gc-dec6-penalty-2',type:'penalty',team:'us',period:1,elapsedMs:16000,player:'Nia Lorenzi',infraction:'Hooking',minutes:1.5},
             {id:'gc-dec6-goal-2',type:'goal',team:'opp',period:2,elapsedMs:834000,oppNum:'67',oppAssist1:'97'},
