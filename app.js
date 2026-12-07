@@ -1829,6 +1829,68 @@
       if(active)game=blankGame();
     }
 
+    // December 5 (5:25 PM): Wolfpack 1, Darien Ice Cats 4 (away). Per Fred; scoresheet not received yet.
+    {
+      const gameId='game-dec-5-darien-ice-cats-g12u-tier-2-pm';
+      const matches=h=>h && h.gameId===gameId;
+      const saved=history.find(matches);
+      const active=matches(game)?game:null;
+      const reportMarker='darpm-dec5-goal-1-v1';
+      if(!saved || !(saved.events || []).some(e=>e.id===reportMarker)){
+        const corrected=normalizeHistoryEntry({
+          ...(saved || {}), id:saved?.id || 'h-dec5pm-darien', gameId,
+          opponent:'Darien Ice Cats G12U - Tier 2', date:'Dec 5', home:1, away:4,
+          manual:false, shootoutWinner:'', goalieStart:'Ana Straker',
+          goalieChanges:[],
+          absentPlayers:['Nia Lorenzi','Vivianne Currence'],
+          events:[
+            {id:'darpm-dec5-goal-1-v1',type:'goal',team:'us',period:1,elapsedMs:0,scorer:'Eve Krause',note:'Period, time and assists not on file yet (no scoresheet). Darien goal details not on file.'}
+          ]
+        });
+        history=[corrected,...history.filter(h=>!matches(h))];
+      }
+      const finalResult=history.find(matches);
+      scheduleResults[gameId]=[finalResult.home,finalResult.away];
+      if(active)game=blankGame();
+    }
+
+    // December 6: Wolfpack 0, CT Game Changers 10 (away). From Fred's scoresheet (15-minute periods).
+    {
+      const gameId='game-dec-6-ct-game-changers';
+      const matches=h=>h && h.gameId===gameId;
+      const saved=history.find(matches);
+      const active=matches(game)?game:null;
+      const reportMarker='gc-dec6-goal-1-v1';
+      if(!saved || !(saved.events || []).some(e=>e.id===reportMarker)){
+        const corrected=normalizeHistoryEntry({
+          ...(saved || {}), id:saved?.id || 'h-dec6-ct-game-changers', gameId,
+          opponent:'CT Game Changers', date:'Dec 6', home:0, away:10,
+          manual:false, shootoutWinner:'', goalieStart:'Adde Zuck',
+          goalieChanges:[],
+          absentPlayers:['Olivia Schortman','Vivianne Currence'],
+          events:[
+            {id:'gc-dec6-goal-1-v1',type:'goal',team:'opp',period:1,elapsedMs:633000,oppNum:'24',oppAssist1:'46'},
+            {id:'gc-dec6-penalty-1',type:'penalty',team:'opp',period:1,elapsedMs:639000,oppNum:'10',infraction:'Checking',minutes:1.5},
+            {id:'gc-dec6-penalty-2',type:'penalty',team:'us',period:1,elapsedMs:16000,player:'Nia Lorenzi',infraction:'Hooking',minutes:1.5},
+            {id:'gc-dec6-goal-2',type:'goal',team:'opp',period:2,elapsedMs:834000,oppNum:'67',oppAssist1:'97'},
+            {id:'gc-dec6-goal-3',type:'goal',team:'opp',period:2,elapsedMs:721000,oppNum:'97',oppAssist1:'67'},
+            {id:'gc-dec6-penalty-3',type:'penalty',team:'opp',period:2,elapsedMs:671000,oppNum:'66',infraction:'Checking',minutes:1.5},
+            {id:'gc-dec6-goal-4',type:'goal',team:'opp',period:2,elapsedMs:540000,oppNum:'46'},
+            {id:'gc-dec6-goal-5',type:'goal',team:'opp',period:2,elapsedMs:277000,oppNum:'88',oppAssist1:'46'},
+            {id:'gc-dec6-goal-6',type:'goal',team:'opp',period:2,elapsedMs:243000,oppNum:'10',oppAssist1:'67'},
+            {id:'gc-dec6-goal-7',type:'goal',team:'opp',period:3,elapsedMs:787000,oppNum:'10',oppAssist1:'16'},
+            {id:'gc-dec6-goal-8',type:'goal',team:'opp',period:3,elapsedMs:509000,oppNum:'66',oppAssist1:'24'},
+            {id:'gc-dec6-goal-9',type:'goal',team:'opp',period:3,elapsedMs:227000,oppNum:'46',oppAssist1:'66',oppAssist2:'6'},
+            {id:'gc-dec6-goal-10',type:'goal',team:'opp',period:3,elapsedMs:120000,oppNum:'4',oppAssist1:'46',oppAssist2:'16'}
+          ]
+        });
+        history=[corrected,...history.filter(h=>!matches(h))];
+      }
+      const finalResult=history.find(matches);
+      scheduleResults[gameId]=[finalResult.home,finalResult.away];
+      if(active)game=blankGame();
+    }
+
     GAMES.forEach(g => {
       if (scheduleResults[g.id]) g.result = [Number(scheduleResults[g.id][0]) || 0, Number(scheduleResults[g.id][1]) || 0];
     });
