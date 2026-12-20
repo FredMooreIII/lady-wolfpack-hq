@@ -1891,6 +1891,66 @@
       if(active)game=blankGame();
     }
 
+    // December 19: Wolfpack 0, Putnam Panthers A1 6 (away). From Fred's scoresheet photo (15-minute periods).
+    // Putnam's sheet logged elapsed time; converted to time remaining. Sheet shows a 7th line (P3 12:45 elapsed, #23)
+    // that is left off to match the 0-6 final Fred gave. Fred: "make your best guesses" on this one.
+    {
+      const gameId='game-dec-19-putnam-panthers-a1';
+      const matches=h=>h && h.gameId===gameId;
+      const saved=history.find(matches);
+      const active=matches(game)?game:null;
+      const reportMarker='put-dec19-goal-1-v1';
+      if(!saved || !(saved.events || []).some(e=>e.id===reportMarker)){
+        const corrected=normalizeHistoryEntry({
+          ...(saved || {}), id:saved?.id || 'h-dec19-putnam-panthers-a1', gameId,
+          opponent:'Putnam Panthers A1', date:'Dec 19', home:0, away:6,
+          manual:false, shootoutWinner:'', goalieStart:'Ana Straker', goalieChanges:[],
+          absentPlayers:['Adde Zuck','Mairead Hornish','Bailey Pelletier','Bailey Moore','Mackenzie Moore','Olivia Schortman','Vivianne Currence'],
+          events:[
+            {id:'put-dec19-goal-1-v1',type:'goal',team:'opp',period:1,elapsedMs:538000,oppNum:'15',note:'Time partly unreadable on scoresheet'},
+            {id:'put-dec19-goal-2',type:'goal',team:'opp',period:1,elapsedMs:168000,oppNum:'11'},
+            {id:'put-dec19-penalty-1',type:'penalty',team:'us',period:2,elapsedMs:810000,player:'Evangeline Zhang',infraction:'Pushing',minutes:1.5,note:'Time not on file'},
+            {id:'put-dec19-goal-3',type:'goal',team:'opp',period:2,elapsedMs:794000,oppNum:'98',note:'Power-play goal'},
+            {id:'put-dec19-goal-4',type:'goal',team:'opp',period:2,elapsedMs:260000,oppNum:'11'},
+            {id:'put-dec19-goal-5',type:'goal',team:'opp',period:2,elapsedMs:219000,oppNum:'2'},
+            {id:'put-dec19-goal-6',type:'goal',team:'opp',period:3,elapsedMs:478000,oppNum:'98'}
+          ]
+        });
+        history=[corrected,...history.filter(h=>!matches(h))];
+      }
+      const finalResult=history.find(matches);
+      scheduleResults[gameId]=[finalResult.home,finalResult.away];
+      if(active)game=blankGame();
+    }
+
+    // December 20: Wolfpack 3, Shoreline Sharks U12 1 (home). From Fred's scoresheet (15-minute periods).
+    {
+      const gameId='game-dec-20-shoreline-sharks-u12';
+      const matches=h=>h && h.gameId===gameId;
+      const saved=history.find(matches);
+      const active=matches(game)?game:null;
+      const reportMarker='sha-dec20-goal-1-v1';
+      if(!saved || !(saved.events || []).some(e=>e.id===reportMarker)){
+        const corrected=normalizeHistoryEntry({
+          ...(saved || {}), id:saved?.id || 'h-dec20-shoreline-sharks-u12', gameId,
+          opponent:'Shoreline Sharks U12', date:'Dec 20', home:3, away:1,
+          manual:false, shootoutWinner:'', goalieStart:'Adde Zuck', goalieChanges:[],
+          absentPlayers:['Olivia Schortman','Vivianne Currence'],
+          events:[
+            {id:'sha-dec20-goal-1-v1',type:'goal',team:'us',period:1,elapsedMs:435000,scorer:'Mairead Hornish'},
+            {id:'sha-dec20-goal-2',type:'goal',team:'us',period:1,elapsedMs:127000,scorer:'Ana Straker'},
+            {id:'sha-dec20-goal-3',type:'goal',team:'opp',period:2,elapsedMs:188000,oppNum:'88'},
+            {id:'sha-dec20-penalty-1',type:'penalty',team:'us',period:3,elapsedMs:870000,player:'Bailey Pelletier',infraction:'Tripping',minutes:1.5},
+            {id:'sha-dec20-goal-4',type:'goal',team:'us',period:3,elapsedMs:127000,scorer:'Eve Krause'}
+          ]
+        });
+        history=[corrected,...history.filter(h=>!matches(h))];
+      }
+      const finalResult=history.find(matches);
+      scheduleResults[gameId]=[finalResult.home,finalResult.away];
+      if(active)game=blankGame();
+    }
+
     GAMES.forEach(g => {
       if (scheduleResults[g.id]) g.result = [Number(scheduleResults[g.id][0]) || 0, Number(scheduleResults[g.id][1]) || 0];
     });

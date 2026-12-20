@@ -20,6 +20,9 @@ Rules for anyone (Claude, ChatGPT/Codex, the Monday task) working on this repo:
 - (none current)
 
 ## Results and game details
+
+- 2026-12-20 — Sun 12/20 vs Shoreline Sharks U12 (home): **W 3-1**, from Fred's scoresheet. Goals: Mairead Hornish (1st), Ana Straker (1st, skating out), Eve Krause (3rd); no assists listed. Adde Zuck in goal the whole game (26 saves on the sheet). Bailey Pelletier tripping (3rd). Absent: Olivia Schortman, Vivianne Currence.
+- 2026-12-20 — Sat 12/19 @ Putnam Panthers A1: **L 0-6** per Fred. Ana Straker in goal the whole game. Evangeline Zhang pushing minor (2nd, time not on file). Absent: Adde Zuck, Mairead Hornish, Bailey Pelletier, Bailey Moore, Mackenzie Moore, Olivia Schortman, Vivianne Currence. Goal times are best guesses from Putnam's sheet (elapsed time converted); the sheet shows a 7th goal line (3rd, #23), left off to match the 0-6 final.
 - 2026-11-04 — Sat 10/31 @ South Windsor A1: **L 0-7**, entered from Fred's scoresheet. Sun 11/1 vs Girls Hat Trick CGHL: **W 1-0**, Ana Straker goal (skated out), Adde Zuck shutout.
 
 - 2026-11-08 — Sun 11/8 @ South Windsor B: **W 7-0**, entered from Fred's scoresheet. Ana Straker in goal the whole game (shutout). Absent: Adde Zuck, Rory Malone, Vivianne Currence. The 3rd-period goal written as "#7" is #77 Eve Krause (confirmed by Fred). Corrections from Fred: the 3rd goal (Noe, P1 1:47) was assisted by Emma Zhang, not Olivia Schortman; the 7th goal (P3 0:44) was scored by Emma Zhang, not Evangeline Zhang.
