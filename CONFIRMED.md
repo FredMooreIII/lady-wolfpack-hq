@@ -22,6 +22,7 @@ Rules for anyone (Claude, ChatGPT/Codex, the Monday task) working on this repo:
 ## Results and game details
 
 - 2026-12-20 — Sun 12/20 vs Shoreline Sharks U12 (home): **W 3-1**, from Fred's scoresheet. Goals: Mairead Hornish (1st), Ana Straker (1st, skating out), Eve Krause (3rd); no assists listed. Adde Zuck in goal the whole game (26 saves on the sheet). Bailey Pelletier tripping (3rd). Absent: Olivia Schortman, Vivianne Currence.
+- 2026-12-20 — No Game MVPs for Dec 19 or Dec 20 (per Fred). Cleared the Dec 5/6 MVPs per the current-week rule.
 - 2026-12-20 — Sat 12/19 @ Putnam Panthers A1: **L 0-6** per Fred. Ana Straker in goal the whole game. Evangeline Zhang pushing minor (2nd, time not on file). Absent: Adde Zuck, Mairead Hornish, Bailey Pelletier, Bailey Moore, Mackenzie Moore, Olivia Schortman, Vivianne Currence. Goal times are best guesses from Putnam's sheet (elapsed time converted); the sheet shows a 7th goal line (3rd, #23), left off to match the 0-6 final.
 - 2026-11-04 — Sat 10/31 @ South Windsor A1: **L 0-7**, entered from Fred's scoresheet. Sun 11/1 vs Girls Hat Trick CGHL: **W 1-0**, Ana Straker goal (skated out), Adde Zuck shutout.
 
