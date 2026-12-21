@@ -17,7 +17,7 @@ Rules for anyone (Claude, ChatGPT/Codex, the Monday task) working on this repo:
 - 2026-11-13 — There is **no Jan 30 game at Enfield**. MHR lists one; ignore it.
 
 ## Practices
-- (none current)
+- 2026-12-21 — Wed 12/23: **Team Secret Santa right after practice** (practice 5:30–6:30 PM, Champions). Players wear something festive to practice. Shown in the practice list and as a Team News card (hides after 12/23).
 
 ## Results and game details
 

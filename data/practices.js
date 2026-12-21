@@ -62,6 +62,7 @@ const PRACTICES = [
     {m:"December 2026", day:"Wed", date:"Dec 16", time:"5:30–6:30 PM", session:"Practice", loc:"Champions Skating Center", optional:false},
     {m:"December 2026", day:"Tue", date:"Dec 22", time:"6:40–7:40 PM", session:"Skills", loc:"Champions Skating Center", optional:false},
     {m:"December 2026", day:"Wed", date:"Dec 23", time:"5:30–6:30 PM", session:"Practice", loc:"Champions Skating Center", optional:false},
+    {m:"December 2026", day:"Wed", date:"Dec 23", time:"After practice", session:"🎅 Team Secret Santa", loc:"Champions Skating Center", optional:false}, // per Fred, Dec 21
     {m:"December 2026", day:"Tue", date:"Dec 29", time:"6:40–7:40 PM", session:"Skills", loc:"Champions Skating Center", optional:false},
     {m:"December 2026", day:"Wed", date:"Dec 30", time:"7:40–8:40 PM", session:"Practice", loc:"Champions Skating Center", optional:false},
 

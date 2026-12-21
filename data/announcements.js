@@ -3,6 +3,15 @@
 // Public site: no kids' names, no contact info, no editable sign-up links.
 const ANNOUNCEMENTS = [
   {
+    title: "🎅 Team Secret Santa",
+    until: "2026-12-23",
+    lines: [
+      "Our team Secret Santa is <strong>Wednesday, Dec 23</strong>, right after practice (5:30–6:30 PM) at Champions Skating Center.",
+      "🎄 Wear something festive to practice that day!"
+    ],
+    link: null
+  },
+  {
     title: "🎁 Holiday Drive",
     until: "2026-11-29",
     lines: [
