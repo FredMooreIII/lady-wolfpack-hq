@@ -1951,6 +1951,30 @@
       if(active)game=blankGame();
     }
 
+    // December 27: Wolfpack 1, West Hartford Wolves B 1 (away). Score and scorer from Fred; scoresheet (pink slip) to come.
+    {
+      const gameId='game-dec-27-west-hartford-wolves-b';
+      const matches=h=>h && h.gameId===gameId;
+      const saved=history.find(matches);
+      const active=matches(game)?game:null;
+      const reportMarker='whw-dec27-goal-1-v1';
+      if(!saved || !(saved.events || []).some(e=>e.id===reportMarker)){
+        const corrected=normalizeHistoryEntry({
+          ...(saved || {}), id:saved?.id || 'h-dec27-west-hartford-wolves-b', gameId,
+          opponent:'West Hartford Wolves B', date:'Dec 27', home:1, away:1,
+          manual:false, shootoutWinner:'', goalieStart:'Ana Straker', goalieChanges:[],
+          absentPlayers:['Adde Zuck','Eve Krause','Lizzie Melchiorre','Olivia Schortman','Hailey Reilly','Vivianne Currence'],
+          events:[
+            {id:'whw-dec27-goal-1-v1',type:'goal',team:'us',period:1,elapsedMs:0,scorer:'Emma Zhang',note:'Period, time and assists not on file yet (scoresheet to come). West Hartford goal details not on file.'}
+          ]
+        });
+        history=[corrected,...history.filter(h=>!matches(h))];
+      }
+      const finalResult=history.find(matches);
+      scheduleResults[gameId]=[finalResult.home,finalResult.away];
+      if(active)game=blankGame();
+    }
+
     GAMES.forEach(g => {
       if (scheduleResults[g.id]) g.result = [Number(scheduleResults[g.id][0]) || 0, Number(scheduleResults[g.id][1]) || 0];
     });
