@@ -3,11 +3,11 @@
 // Public site: no kids' names, no contact info, no editable sign-up links.
 const ANNOUNCEMENTS = [
   {
-    title: "🍽️ Tournament Team Dinner (tentative)",
+    title: "🏒 Northstars Winter Classic: Jan 15–17",
     until: "2027-01-15",
     lines: [
-      "Tentative team dinner <strong>Friday, Jan 15 at 6:00 PM</strong> during the Northstars Winter Classic in Glens Falls.",
-      "Details to follow."
+      "🍽️ Tentative team dinner <strong>Friday, Jan 15 at 6:00 PM</strong> in Glens Falls. Details to follow.",
+      "🏨 Check your hotel stay: our last scheduled game is Sunday, Jan 17, so you may not need Monday night."
     ],
     link: null
   },

@@ -57,6 +57,7 @@ Rules for anyone (Claude, ChatGPT/Codex, the Monday task) working on this repo:
 
 ## Pack Business (newsletter + site)
 - 2026-12-28 — Tentative team dinner **Fri 1/15 at 6:00 PM** at the Northstars Winter Classic (Glens Falls), details to follow (per Fred). Team News card on Home until 1/15; include in newsletters until then.
+- 2026-12-28 — Families should check their hotel stay for Northstars: our last scheduled game is Sun 1/17, so they may not need Monday night (per Fred). Same Team News card; include in newsletters until 1/15.
 
 ## Display rules
 - 2026-11-04 — Game MVP section shows **only the current week's MVPs**. Remove older ones when adding new ones.
