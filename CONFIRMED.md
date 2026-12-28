@@ -56,7 +56,7 @@ Rules for anyone (Claude, ChatGPT/Codex, the Monday task) working on this repo:
 - 2026-11-28 — No Game MVPs confirmed for the Avon Thanksgiving Tournament (Fred not sure there were any). Cleared last week's MVPs per the current-week rule. Add any if Fred names them.
 
 ## Pack Business (newsletter + site)
-- (none current)
+- 2026-12-28 — Tentative team dinner **Fri 1/15 at 6:00 PM** at the Northstars Winter Classic (Glens Falls), details to follow (per Fred). Team News card on Home until 1/15; include in newsletters until then.
 
 ## Display rules
 - 2026-11-04 — Game MVP section shows **only the current week's MVPs**. Remove older ones when adding new ones.
