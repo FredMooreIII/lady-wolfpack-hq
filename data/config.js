@@ -11,6 +11,7 @@ const RINK_COORDS = {
   };
 const KNOWN_ABSENCES = {
     // Vivianne Currence is on the roster but hasn't played and won't: mark her absent for every game (per Fred, Nov 23).
+    'game-dec-27-west-hartford-wolves-b': ['Adde Zuck','Eve Krause','Lizzie Melchiorre','Olivia Schortman','Hailey Reilly','Vivianne Currence'],
     'game-nov-21-avon-12u-b': ['Vivianne Currence'],
     'game-nov-22-central-a1': ['Vivianne Currence'],
     'g87055': ['Ana Straker','Vivianne Currence'],
