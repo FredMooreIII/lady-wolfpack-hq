@@ -49,7 +49,6 @@ const GAMES = [
     {m:"January 2027", day:"Sun", date:"Jan 17", time:"TBD", side:"away", opp:"Northstars Winter Classic", loc:"Glens Falls Recreation Center Ice Rink", type:"Tournament", result:null},
     {m:"January 2027", day:"Mon", date:"Jan 18", time:"TBD", side:"away", opp:"Northstars Winter Classic", loc:"Glens Falls Recreation Center Ice Rink", type:"Tournament", result:null},
     {m:"January 2027", day:"Sat", date:"Jan 23", time:"11:20 AM", side:"home", opp:"West Haven A1", loc:"Champions Skating Center", type:"League", result:null},
-    {m:"January 2027", day:"Sun", date:"Jan 24", time:"10:30 AM", side:"away", opp:"Girls Hat Trick CGHL", loc:"Danbury Ice Arena", type:"League", result:null},
     {m:"January 2027", day:"Sun", date:"Jan 24", time:"11:30 AM", side:"away", opp:"CT Hat Trick G12U - Tier 2", loc:"Danbury Liberty", type:"League", result:null},
     {m:"January 2027", day:"Sun", date:"Jan 31", time:"8:40 AM", side:"home", opp:"Central CT U12 Girls CGHL", loc:"Champions Lower Rink", type:"League", result:null},
 

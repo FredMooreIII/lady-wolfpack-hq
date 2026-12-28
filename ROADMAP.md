@@ -156,3 +156,8 @@ _Weekly game-report + Player of the Week update from Fred._
 
 ## Added November 16, 2026 (Monday ops task)
 - [x] Sun 11/15 @ Wonderland Wizards 12U B Blue: final L 2-3 added to data/schedule.js from MyHockeyRankings (Crossbar had no Final posted; no scoresheet yet). Header record now 6-15-3, matching MHR's all-games line. Swap in a full game report if Fred sends the scoresheet.
+
+## Added December 28, 2026 (Monday ops task)
+- [x] Removed Sun 1/24 10:30 AM @ Girls Hat Trick CGHL (Danbury Ice Arena) from data/schedule.js: no longer on Crossbar's schedule or games pages, and it overlapped the 11:30 AM CT Hat Trick game at a different rink. Flagged for Fred.
+- Crossbar also dropped Sun 1/10 8:00 AM @ Hamden U12 Girls. Left on the site because CONFIRMED.md has Fred's time for it; flagged for Fred.
+- Sun 12/27 @ West Hartford Wolves B: no final on Crossbar or MHR and nothing from Fred yet, so no result entered.
