@@ -23,6 +23,8 @@ Rules for anyone (Claude, ChatGPT/Codex, the Monday task) working on this repo:
 
 ## Results and game details
 
+- 2026-12-28 — Game MVPs, Sat 10/3 vs South Windsor B: **Emma Zhang & Mairead Hornish** (per Fred: "Raider" in the Oct newsletter is Mairead Hornish's nickname). Record only; the site shows current-week MVPs only.
+
 - 2026-12-28 — Sun 12/27 @ West Hartford Wolves B: **T 1-1**, per Fred. Emma Zhang (#22) scored our goal. Game MVPs: **Emma Zhang & Mackenzie Moore**. Absent: Adde Zuck, Eve Krause, Lizzie Melchiorre, Olivia Schortman, Hailey Reilly, Vivianne Currence. Ana Straker entered in goal (assumed: Adde was out). Period/time/assists wait for the scoresheet (pink slip) Fred will send.
 
 - 2026-12-20 — Sun 12/20 vs Shoreline Sharks U12 (home): **W 3-1**, from Fred's scoresheet. Goals: Mairead Hornish (1st), Ana Straker (1st, skating out), Eve Krause (3rd); no assists listed. Adde Zuck in goal the whole game (26 saves on the sheet). Bailey Pelletier tripping (3rd). Absent: Olivia Schortman, Vivianne Currence.
