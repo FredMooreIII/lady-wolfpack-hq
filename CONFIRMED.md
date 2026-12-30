@@ -9,6 +9,8 @@ Rules for anyone (Claude, ChatGPT/Codex, the Monday task) working on this repo:
 
 ## Schedule
 
+- 2026-12-29 — Sat 2/6 @ Wallingford Hawks Blue moved 15 minutes earlier to **9:30 AM** (arrive 8:30), per Fred. Crossbar updated to match.
+
 - 2026-12-28 — **Northstars Winter Classic** schedule from tournament director Royce Lawrence's email (Dec 27), per Fred: Fri 1/15 11:30 AM vs Ice Cats 12U A (Glens Falls Rec Center); Fri 1/15 3:15 PM vs Beaver Dam Girls 12U ("W-Sara", rink not confirmed); Sat 1/16 6:45 PM vs Ice Cats U12AA (Harding Mazzotti Arena); Sun 1/17 12:30 PM vs NY Dynamo G12U (Rec Center); Sun 1/17 3:00 PM championship, 1 seed vs 2 seed (Rec Center). Email dates read 2026 (typo for 2027). Mon 1/18 removed (no games for our division). Open question: the sheet lists our division as 12-1 with the Ice Cats AA team, but Royce replied that we are in the lower division, so times/opponents may still change.
 - 2026-12-07 — Sat 12/5 5:25 PM @ Darien Ice Cats: **L 1-4**, Eve Krause goal, Ana Straker in goal the whole game. Absent: Nia Lorenzi, Vivianne Currence (Fred unsure who else). No scoresheet yet, so goal times/assists aren't on file.
 - 2026-12-07 — Sun 12/6 @ CT Game Changers: **L 0-10**, from Fred's scoresheet. Adde Zuck started in goal; Ana Straker took over halfway through the 2nd (about 7:30 left), per Fred. Absent: Olivia Schortman, Vivianne Currence. Nia Lorenzi hooking minor (1st). Opponent jersey numbers are best-effort reads.

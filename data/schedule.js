@@ -54,7 +54,7 @@ const GAMES = [
     {m:"January 2027", day:"Sun", date:"Jan 24", time:"11:30 AM", side:"away", opp:"CT Hat Trick G12U - Tier 2", loc:"Danbury Liberty", type:"League", result:null},
     {m:"January 2027", day:"Sun", date:"Jan 31", time:"8:40 AM", side:"home", opp:"Central CT U12 Girls CGHL", loc:"Champions Lower Rink", type:"League", result:null},
 
-    {m:"February 2027", day:"Sat", date:"Feb 6", time:"9:45 AM", side:"away", opp:"Wallingford Hawks Blue", loc:"Choate Hockey Rink - Hemenway Rink", type:"League", result:null},
+    {m:"February 2027", day:"Sat", date:"Feb 6", time:"9:30 AM", side:"away", opp:"Wallingford Hawks Blue", loc:"Choate Hockey Rink - Hemenway Rink", type:"League", result:null},
     {m:"February 2027", day:"Sun", date:"Feb 7", time:"8:40 AM", side:"home", opp:"Simsbury B", loc:"Champions Skating Center", type:"League", result:null},
     {m:"February 2027", day:"Sat", date:"Feb 13", time:"11:20 AM", side:"home", opp:"Central A1", loc:"Champions Skating Center", type:"League", result:null},
     {m:"February 2027", day:"Sun", date:"Feb 14", time:"4:00 PM", side:"away", opp:"Enfield B", loc:"Enfield Twin Rinks", type:"League", result:null},
